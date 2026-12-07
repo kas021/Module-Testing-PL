@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repositoryId": "module-testing-pl",
-  "publishedAtMs": 1795444273280,
+  "publishedAtMs": 1796670890402,
   "provider": {
     "providerID": "synthetiq-subtitles",
     "version": 1,
@@ -10,6 +10,6 @@
     "config": {
       "minAppVersion": "9.0.74"
     },
-    "signature": "y7W9mtaIGF5jp5D3uKh1tgGwVbsP5J+YH1vwb7pdf7ZjQx7v7aLsuHsrDeqgYSUaVoPdNrK3ZH9gTt43a2Ho3Q=="
+    "signature": "zJP92+69wiJq+SXg+3Ype8ycWEGQmvFzzLp+I4sJBVU4SDaFS2U0F1ffGhFNX/HBDafH23RHT3BtCgFArs/HLw=="
   }
 }
